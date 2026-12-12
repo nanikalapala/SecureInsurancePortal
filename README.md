@@ -8,7 +8,7 @@
 [![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![AWS](https://img.shields.io/badge/AWS-OIDC%20%7C%20S3%20%7C%20SSM-FF9900?logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
 
-**Insurance Portal CI/CD** is an end-to-end portfolio project that combines a Node.js/Express insurance admin dashboard with MySQL, Docker, GitHub Actions, DevSecOps tooling, AWS, and EC2 deployment.
+**Secure Insurance Portal** is an end-to-end portfolio project that combines a Node.js/Express insurance admin dashboard with MySQL, Docker, GitHub Actions, DevSecOps tooling, AWS, and EC2 deployment.
 
 The project demonstrates the complete software delivery lifecycle: application development, dependency installation, syntax and code-quality checks, source and dependency scanning, container image creation and scanning, secure deployment, dynamic security testing, and AI-assisted security reporting.
 
