@@ -1,6 +1,54 @@
 # Insurance Portal CI/CD
 
-An end-to-end DevSecOps project for an insurance administration portal. The application manages policies, members, claims, payments, users, dashboard metrics, and downloadable reports. It combines a Node.js/Express application with MySQL, Docker, GitHub Actions, security scanning, AWS reporting, and deployment to an EC2 host.
+> A full-stack insurance administration project with an automated DevSecOps pipeline, Docker containerization, AWS security reporting, and EC2 deployment.
+
+[![CI/CD Pipeline](https://github.com/nanikalapala/new-cicd/actions/workflows/pipeline.yml/badge.svg)](https://github.com/nanikalapala/new-cicd/actions/workflows/pipeline.yml)
+[![Node.js](https://img.shields.io/badge/Node.js-24-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![AWS](https://img.shields.io/badge/AWS-OIDC%20%7C%20S3%20%7C%20SSM-FF9900?logo=amazonwebservices&logoColor=white)](https://aws.amazon.com/)
+
+**Insurance Portal CI/CD** is an end-to-end portfolio project that combines a Node.js/Express insurance admin dashboard with MySQL, Docker, GitHub Actions, DevSecOps tooling, AWS, and EC2 deployment.
+
+The project demonstrates the complete software delivery lifecycle: application development, dependency installation, syntax and code-quality checks, source and dependency scanning, container image creation and scanning, secure deployment, dynamic security testing, and AI-assisted security reporting.
+
+## What This Project Demonstrates
+
+- Building a role-based insurance administration interface with Node.js and EJS
+- Designing REST-style APIs backed by a relational MySQL database
+- Packaging and running applications consistently with Docker
+- Automating validation and deployment with GitHub Actions
+- Applying shift-left and supply-chain security practices
+- Publishing immutable container images to Docker Hub
+- Deploying to EC2 through SSH
+- Using GitHub OIDC to assume a short-lived AWS role
+- Sanitizing security findings before sending them to cloud processing
+- Producing and archiving security reports as workflow artifacts
+
+## Project Architecture
+
+```mermaid
+flowchart LR
+    A[Developer] -->|Push or Pull Request| B[GitHub Repository]
+    B --> C[GitHub Actions CI/CD]
+    C --> D[Install and Test]
+    D --> E[SonarQube, Semgrep, Snyk, Trivy]
+    E -->|Master/Main| F[Build Docker Image]
+    F --> G[Scan Container]
+    G --> H[Push to Docker Hub]
+    H --> I[Deploy through SSH]
+    I --> J[Ubuntu EC2]
+    J --> K[Insurance Container on Port 3001]
+    K --> L[OWASP ZAP DAST Scan]
+    K --> M[MySQL Database]
+
+    C --> N[AI Security Report Workflow]
+    N --> O[Trivy and Gitleaks]
+    O --> P[Sanitize Findings]
+    P -->|OIDC| Q[AWS S3]
+    Q --> R[EC2 Systems Manager]
+    R --> S[Markdown Security Report]
+```
 
 ## Project Overview
 
