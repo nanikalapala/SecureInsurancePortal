@@ -1,8 +1,8 @@
-# Secure-Insurance-Portal
+# Secure Insurance Portal
 
 > A full-stack insurance administration project with an automated DevSecOps pipeline, Docker containerization, AWS security reporting, and EC2 deployment.
 
-[![CI/CD Pipeline](https://github.com/nanikalapala/new-cicd/actions/workflows/pipeline.yml/badge.svg)](https://github.com/nanikalapala/new-cicd/actions/workflows/pipeline.yml)
+[![CI/CD Pipeline](https://github.com/nanikalapala/SecureInsurancePortal/actions/workflows/pipeline.yml/badge.svg)](https://github.com/nanikalapala/SecureInsurancePortal/actions/workflows/pipeline.yml)
 [![Node.js](https://img.shields.io/badge/Node.js-24-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
@@ -125,8 +125,8 @@ Install the following for local development:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/nanikalapala/new-cicd.git
-   cd new-cicd
+   git clone https://github.com/nanikalapala/SecureInsurancePortal.git
+   cd SecureInsurancePortal
    ```
 
 2. Install dependencies:
