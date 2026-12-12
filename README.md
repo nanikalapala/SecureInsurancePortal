@@ -1,4 +1,4 @@
-# Insurance Portal CI/CD
+# Secure-Insurance-Portal
 
 > A full-stack insurance administration project with an automated DevSecOps pipeline, Docker containerization, AWS security reporting, and EC2 deployment.
 
